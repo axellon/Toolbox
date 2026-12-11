@@ -1,5 +1,7 @@
 # The Linux IT Guy Toolbox app list. Lines starting with # are comments.
+#
 # Columns (header names matter, order does not; only Label is required):
+#
 #   Category      Group heading in the Apps tab (empty = "Other").
 #   Label         Name shown in the UI.
 #   Package Name  Native package(s), space-separated. Prefix a token with
@@ -9,8 +11,35 @@
 #   Flatpak ID    Flathub application ID (e.g. com.brave.Browser).
 #   Exec Name     Command used by the Launch button for the native package.
 #   Notes         Free text shown next to the label (searchable).
+#
 # A row may fill both Package Name and Flatpak ID; the UI then offers both.
 # Fields containing commas must be "quoted".
+#
+# --- Adrians custom section (2026-12-11) ---
+# Routine after system update on every migration (Arch or Debian base):
+# 1) printer + scanner drivers, 2) Windows fonts.
+# IMPORTANT Toolbox limits, checked against src/engine.rs:
+# - Toolbox only runs pacman / apt / dnf. It has NO AUR support, so
+#   AUR packages can NOT go in this file (pacman -S would fail on them).
+# - If ANY arch:/debian: token exists in a row, ONLY those tokens are used
+#   on that distro — unprefixed tokens in the same row are IGNORED there.
+#   So every arch:/debian: row below lists the full set per distro.
+# Devices (2026-12-11): printer Epson L5290 (EcoTank all-in-one, ESC/P-R),
+# scanner Epson DS-770 II (USB document scanner).
+# - L5290 print driver is ESC/P-R, supported since escpr 1.7.15:
+#   Debian/Mint: printer-driver-escpr (official repo, in this file).
+#   Arch/Omarchy: AUR only as epson-inkjet-printer-escpr 1.8.10-1,
+#   so it is NOT installable via Toolbox — run yay -S epson-inkjet-printer-escpr.
+#   Fallback on Arch: try driverless IPP Everywhere first in system-config-printer.
+# - Epson Scan 2 covers BOTH devices (L5290 scanner + DS-770 II, listed in
+#   epsonscan2 6.7.65 supported list) and is NOT in this file:
+#   Arch: yay -S epsonscan2 (fallback epsonscan2-bin)
+#   Debian/Mint: .deb bundle + install.sh from Epson's site.
+#   Note: epsonscan2 1.8.8 source download sometimes returns 403 from Epson
+#   CDN — epsonscan2-bin is the fallback if the source build fails.
+# - ttf-ms-win11-auto is AUR-only, so it is NOT in this file either.
+#   The Fonts rows below use official-repo packages only.
+#
 Category,Label,Package Name,Flatpak ID,Exec Name,Notes
 Browsers,Brave Browser,,com.brave.Browser,brave,
 Browsers,Brave Origin,brave-origin,,brave-origin,Light privacy-focused browser (needs Brave's repo)
@@ -61,3 +90,12 @@ Utilities,LocalSend,,org.localsend.localsend_app,localsend,
 Utilities,Mission Center,,io.missioncenter.MissionCenter,missioncenter,
 Utilities,Proton VPN,,com.protonvpn.www,protonvpn-app,
 Utilities,qBittorrent,qbittorrent,,qbittorrent,
+Printer & Scanner,CUPS Printing System,arch:cups arch:cups-pdf arch:cups-browsed debian:cups debian:cups-browsed debian:cups-filters,,,"Print server + PDF printer; then enable with sudo systemctl enable --now cups"
+Printer & Scanner,Printer Drivers (Generic),arch:gutenprint arch:foomatic-db arch:foomatic-db-engine debian:printer-driver-gutenprint debian:printer-driver-all,,,"Covers most Canon Epson HP Brother printers"
+Printer & Scanner,Epson L5290 Driver (ESC/P-R),debian:printer-driver-escpr arch:-,,,"L5290 supported since escpr 1.7.15; Debian only in Toolbox - Arch: yay -S epson-inkjet-printer-escpr"
+Printer & Scanner,Printer Settings,system-config-printer,,system-config-printer,GUI to add printers
+Printer & Scanner,Scanner Drivers (SANE),arch:sane arch:sane-airscan debian:sane-utils debian:sane-airscan,,,"SANE backend + driverless AirScan/eSCL scanning"
+Printer & Scanner,Simple Scan,simple-scan,,simple-scan,GUI scanner - test with scanimage -L
+Printer & Scanner,USB Tools,usbutils,,,Check USB scanner/printer with lsusb
+Fonts,Windows Fonts (Carlito/Caladea/Liberation),arch:ttf-carlito arch:ttf-caladea arch:ttf-liberation debian:fonts-crosextra-carlito debian:fonts-crosextra-caladea debian:fonts-liberation,,,"Metric-compatible Calibri Cambria Arial Times - safe for Office docs"
+Fonts,Microsoft Core Fonts (Debian only),debian:ttf-mscorefonts-installer arch:-,,,"Arial Times Verdana asli; Debian only; needs EULA accept - install manually if Toolbox stalls on the prompt"
