@@ -105,7 +105,7 @@ On first launch the starter list is copied to `~/.config/linux-toolbox/apps_conf
 Header names matter but column order doesn't. Lines starting with `#` are comments. A row can fill in both `Package Name` and `Flatpak ID` to offer both sources. Names are checked against a strict character set and may not start with `-`; rows that fail are skipped and a warning goes to the log. Example:
 
 ```csv
-Office Tools,LibreOffice,libreoffice arch:libreoffice-fresh,,libreoffice,
+Office Tools,LibreOffice,libreoffice arch:libreoffice-fresh debian:libreoffice-writer,org.libreoffice.LibreOffice,libreoffice,Mint: detects Writer; full suite via apt
 Multimedia,OBS Studio,obs-studio,com.obsproject.Studio,obs,
 ```
 ### Cursors
