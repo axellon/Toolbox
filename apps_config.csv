@@ -77,7 +77,7 @@ Multimedia,OBS Studio,obs-studio,com.obsproject.Studio,obs,
 Multimedia,Spotify,,com.spotify.Client,spotify,
 Multimedia,Stremio,,com.stremio.Stremio,stremio,
 Multimedia,VLC,vlc,,vlc,
-Office Tools,LibreOffice,libreoffice arch:libreoffice-fresh,,libreoffice,
+Office Tools,LibreOffice,libreoffice arch:libreoffice-fresh debian:libreoffice-writer,org.libreoffice.LibreOffice,libreoffice,Debian/Mint: detects preinstalled Writer - full suite: sudo apt install libreoffice
 Office Tools,Obsidian,,md.obsidian.Obsidian,obsidian,
 Office Tools,OnlyOffice,arch:onlyoffice-bin debian:onlyoffice-desktopeditors,org.onlyoffice.desktopeditors,desktopeditors,
 Utilities,Bitwarden,,com.bitwarden.desktop,bitwarden,
