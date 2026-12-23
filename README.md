@@ -51,7 +51,7 @@ sudo dnf install -y git rust cargo gcc make polkit curl xz
 Run this in the same terminal. It downloads, builds, installs and opens Toolbox:
 
 ```bash
-cd ~ && git clone https://github.com/TheLinuxITGuy/Toolbox.git && cd Toolbox && make && sudo make install && setsid -f linux-toolbox
+cd ~ && git clone https://github.com/axellon/Toolbox.git && cd Toolbox && make && sudo make install && setsid -f linux-toolbox
 ```
 
 The first build takes a few minutes. After that, open **TLIG Toolbox** from your app menu.
