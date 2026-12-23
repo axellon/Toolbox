@@ -53,7 +53,7 @@ Browsers,Zen,,app.zen_browser.zen,zen-browser,
 Communication,Discord,,com.discordapp.Discord,discord,
 Communication,Signal,,org.signal.Signal,signal-desktop,
 Communication,Slack,,com.slack.Slack,slack,
-Communication,Telegram,telegram-desktop,,telegram-desktop,Fedora: needs RPM Fusion
+Communication,Telegram,telegram-desktop,org.telegram.desktop,telegram-desktop,Fedora: needs RPM Fusion
 Communication,Thunderbird,thunderbird,,thunderbird,
 Dev Tools,Bottles,,com.usebottles.bottles,bottles,
 Dev Tools,Boxes,,org.gnome.Boxes,gnome-boxes,
