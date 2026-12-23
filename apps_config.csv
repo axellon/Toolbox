@@ -42,7 +42,7 @@
 #
 Category,Label,Package Name,Flatpak ID,Exec Name,Notes
 Browsers,Brave Browser,,com.brave.Browser,brave,
-Browsers,Brave Origin,brave-origin,,brave-origin,Light privacy-focused browser (needs Brave's repo)
+Browsers,Brave Origin,brave-origin,,brave-origin,Light browser; needs Brave repo
 Browsers,Firefox,firefox,,firefox,
 Browsers,Google Chrome,,com.google.Chrome,google-chrome,
 Browsers,LibreWolf,,io.gitlab.librewolf-community,librewolf,
@@ -68,7 +68,7 @@ Gaming,ProtonPlus,,com.vysp3r.ProtonPlus,protonplus,
 Gaming,ProtonUp-Qt,,net.davidotek.pupgui2,protonup-qt,
 Gaming,RetroArch,retroarch,,retroarch,
 Gaming,Sober,,org.vinegarhq.Sober,sober,
-Gaming,Steam,steam,,steam,Native package (Arch: multilib; Fedora: RPM Fusion)
+Gaming,Steam,steam,,steam,Arch: multilib; Fedora: RPM Fusion
 Gaming,Steam,,com.valvesoftware.Steam,steam,Flatpak
 Multimedia,Audacity,audacity,,audacity,
 Multimedia,GIMP,,org.gimp.GIMP,gimp,
@@ -77,7 +77,7 @@ Multimedia,OBS Studio,obs-studio,com.obsproject.Studio,obs,
 Multimedia,Spotify,,com.spotify.Client,spotify,
 Multimedia,Stremio,,com.stremio.Stremio,stremio,
 Multimedia,VLC,vlc,,vlc,
-Office Tools,LibreOffice,libreoffice arch:libreoffice-fresh debian:libreoffice-writer,org.libreoffice.LibreOffice,libreoffice,Debian/Mint: detects preinstalled Writer - full suite: sudo apt install libreoffice
+Office Tools,LibreOffice,libreoffice arch:libreoffice-fresh debian:libreoffice-writer,org.libreoffice.LibreOffice,libreoffice,Mint: detects Writer; full suite via apt
 Office Tools,Obsidian,,md.obsidian.Obsidian,obsidian,
 Office Tools,OnlyOffice,arch:onlyoffice-bin debian:onlyoffice-desktopeditors,org.onlyoffice.desktopeditors,desktopeditors,
 Utilities,Bitwarden,,com.bitwarden.desktop,bitwarden,
@@ -90,12 +90,12 @@ Utilities,LocalSend,,org.localsend.localsend_app,localsend,
 Utilities,Mission Center,,io.missioncenter.MissionCenter,missioncenter,
 Utilities,Proton VPN,,com.protonvpn.www,protonvpn-app,
 Utilities,qBittorrent,qbittorrent,,qbittorrent,
-Printer & Scanner,CUPS Printing System,arch:cups arch:cups-pdf arch:cups-browsed debian:cups debian:cups-browsed debian:cups-filters,,,"Print server + PDF printer; then enable with sudo systemctl enable --now cups"
+Printer & Scanner,CUPS Printing System,arch:cups arch:cups-pdf arch:cups-browsed debian:cups debian:cups-browsed debian:cups-filters,,,Then: sudo systemctl enable --now cups
 Printer & Scanner,Printer Drivers (Generic),arch:gutenprint arch:foomatic-db arch:foomatic-db-engine debian:printer-driver-gutenprint debian:printer-driver-all,,,"Covers most Canon Epson HP Brother printers"
-Printer & Scanner,Epson L5290 Driver (ESC/P-R),debian:printer-driver-escpr arch:-,,,"L5290 supported since escpr 1.7.15; Debian only in Toolbox - Arch: yay -S epson-inkjet-printer-escpr"
+Printer & Scanner,Epson L5290 Driver (ESC/P-R),debian:printer-driver-escpr arch:-,,,ESC/P-R driver for L5290
 Printer & Scanner,Printer Settings,system-config-printer,,system-config-printer,GUI to add printers
-Printer & Scanner,Scanner Drivers (SANE),arch:sane arch:sane-airscan debian:sane-utils debian:sane-airscan,,,"SANE backend + driverless AirScan/eSCL scanning"
+Printer & Scanner,Scanner Drivers (SANE),arch:sane arch:sane-airscan debian:sane-utils debian:sane-airscan,,,SANE + driverless AirScan/eSCL
 Printer & Scanner,Simple Scan,simple-scan,,simple-scan,GUI scanner - test with scanimage -L
 Printer & Scanner,USB Tools,usbutils,,,Check USB scanner/printer with lsusb
-Fonts,Windows Fonts (Carlito/Caladea/Liberation),arch:ttf-carlito arch:ttf-caladea arch:ttf-liberation debian:fonts-crosextra-carlito debian:fonts-crosextra-caladea debian:fonts-liberation,,,"Metric-compatible Calibri Cambria Arial Times - safe for Office docs"
-Fonts,Microsoft Core Fonts (Debian only),debian:ttf-mscorefonts-installer arch:-,,,"Arial Times Verdana asli; Debian only; needs EULA accept - install manually if Toolbox stalls on the prompt"
+Fonts,Windows Fonts (Carlito/Caladea/Liberation),arch:ttf-carlito arch:ttf-caladea arch:ttf-liberation debian:fonts-crosextra-carlito debian:fonts-crosextra-caladea debian:fonts-liberation,,,Calibri Cambria Arial Times substitutes
+Fonts,Microsoft Core Fonts (Debian only),debian:ttf-mscorefonts-installer arch:-,,,Arial Times Verdana asli; Debian only; EULA
