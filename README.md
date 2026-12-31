@@ -42,7 +42,7 @@ On Omarchy, Toolbox matches your current theme and changes with it. Here it is i
 Open a terminal, paste this with **Ctrl + Shift + V** and press Enter:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/TheLinuxITGuy/Toolbox/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/axellon/Toolbox/main/install.sh | bash
 ```
 
 It installs the build tools for your distro, downloads Toolbox into `~/Toolbox`, builds it and installs it. Your password stays hidden while you type it. The first build also downloads the Blood compiler (about 145 MB, 280 MB unpacked). After that, open **TLIG Toolbox** from your app menu.
