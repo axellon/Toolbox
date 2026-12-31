@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The Linux IT Guy Toolbox: one line installer
 #
-#   curl -fsSL https://raw.githubusercontent.com/TheLinuxITGuy/Toolbox/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/axellon/Toolbox/main/install.sh | bash
 #
 # Installs the build tools for your distro, downloads Toolbox into ~/Toolbox,
 # builds it as you and installs it system wide (it asks for your password
@@ -20,7 +20,7 @@
 
 set -euo pipefail
 
-REPO_URL="https://github.com/TheLinuxITGuy/Toolbox.git"
+REPO_URL="https://github.com/axellon/Toolbox.git"
 FEDORA_PACKAGES=(clang lld wayland-devel libxkbcommon-devel libxcb-devel freetype-devel
     harfbuzz-devel fontconfig-devel vulkan-loader mesa-vulkan-drivers)
 
