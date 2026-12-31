@@ -85,7 +85,7 @@ sudo rpm-ostree install -y git gcc make clang lld wayland-devel libxkbcommon-dev
 Run this in the same terminal. It downloads, builds, installs and opens Toolbox:
 
 ```bash
-cd ~ && git clone https://github.com/TheLinuxITGuy/Toolbox.git && cd Toolbox && make && sudo make install && setsid -f linux-toolbox
+cd ~ && git clone https://github.com/axellon/Toolbox.git && cd Toolbox && make && sudo make install && setsid -f linux-toolbox
 ```
 
 </details>
